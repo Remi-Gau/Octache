@@ -34,7 +34,7 @@ jobs:
 
     steps:
     - name: Install MAT
-      uses: matlab-actions/setup-matlab@v3.1.0
+      uses: matlab-actions/setup-matlab@v3.2.1
       with:
         release: ${{ matrix.version }}
 
